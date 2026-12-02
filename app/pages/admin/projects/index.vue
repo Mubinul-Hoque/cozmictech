@@ -277,8 +277,8 @@
                   <div class="ml-3.5 max-w-xs sm:max-w-sm truncate">
                     <div class="text-sm font-bold text-[#364d59] group-hover:text-slate-900 transition-colors truncate" :title="project.title">{{ project.title }}</div>
                     <div class="flex flex-wrap gap-1 mt-1">
-                      <span v-for="pc in project.project_categories || []" :key="pc.category.id" class="inline-block bg-slate-100 text-slate-600 text-[9px] font-bold uppercase tracking-wider px-1.5 py-0.5 rounded">
-                        {{ pc.category.name }}
+                      <span v-if="project.location" class="inline-block bg-slate-100 text-slate-600 text-[9px] font-bold uppercase tracking-wider px-1.5 py-0.5 rounded" title="Project Location">
+                        {{ project.location }}
                       </span>
                     </div>
                   </div>

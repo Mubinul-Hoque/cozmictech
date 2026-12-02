@@ -38,6 +38,7 @@ export default defineEventHandler(async (event) => {
       const projectSelect = {
         id: true,
         title: true,
+        location: true,
         sector_id: true,
         status: true,
         images_json: true,
